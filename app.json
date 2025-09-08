@@ -1,0 +1,21 @@
+{
+  "CustomerID": 12345,
+  "Tenure": 12,
+  "PreferredLoginDevice": "Mobile",
+  "CityTier": 2,
+  "WarehouseToHome": 5.2,
+  "PreferredPaymentMode": "Debit Card",
+  "Gender": "Male",
+  "HourSpendOnApp": 3.5,
+  "NumberOfDeviceRegistered": 2,
+  "PreferedOrderCat": "Laptop & Accessory",
+  "SatisfactionScore": 4,
+  "MaritalStatus": "Single",
+  "NumberOfAddress": 1,
+  "Complain": 0,
+  "OrderAmountHikeFromlastYear": 15.0,
+  "CouponUsed": 2,
+  "OrderCount": 8,
+  "DaySinceLastOrder": 20,
+  "CashbackAmount": 250.5
+}
